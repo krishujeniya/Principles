@@ -9,7 +9,7 @@ A curated knowledge repository synthesizing behavioral psychology models, cognit
 
 ## Core Knowledge Areas
 - **Prompt Architecture ([`Prompt/`](Prompt/README.md))**: Task-contract compilation, EVPI clarification rubrics, structural token budget optimization, and 26 company-level AI system-prompt catalogs (`14,889` combined principles).
-- **Cognitive & Behavioral Psychology ([`Psychology/`](Psychology/Web/principles.md))**: Web & product psychology (`283` numbered principles in [`Psychology/Web/principles.md`](Psychology/Web/principles.md)) and vertical short-form video psychology (`116` principles in [`Psychology/short_form_video.md`](Psychology/short_form_video.md)).
+- **Cognitive & Behavioral Psychology ([`Psychology/`](Psychology/README.md))**: Web & product psychology (`283` numbered principles in [`Psychology/Web/principles.md`](Psychology/Web/principles.md)) and vertical short-form video psychology (`116` principles in [`Psychology/Video/short_form_video.md`](Psychology/Video/short_form_video.md)).
 - **Startup & AI Builder Playbooks ([`Startup/`](Startup/README.md))**: `46` structured founder, AI lab, engineering, physical AI, and go-to-market notes (`395` numbered sections) organized across five thematic domains.
 - **Engineering Governance**: The FAANG/Top 1% production invariants, deterministic test ratchets, and maker/checker separation.
 
@@ -18,7 +18,7 @@ A curated knowledge repository synthesizing behavioral psychology models, cognit
 | Directory | Contents | Entry Point |
 | :--- | :--- | :--- |
 | `Prompt/` | 26 AI company prompt & tool catalogs (80 source files) | [`Prompt/README.md`](Prompt/README.md) |
-| `Psychology/` | Web product psychology (283 entries) & short-form video psychology (116 entries) | [`Psychology/Web/principles.md`](Psychology/Web/principles.md) · [`Psychology/short_form_video.md`](Psychology/short_form_video.md) |
+| `Psychology/` | Web product psychology (283 entries) & short-form video psychology (116 entries) | [`Psychology/README.md`](Psychology/README.md) |
 | `Startup/` | 46 startup, AI lab, agentic engineering, deep-tech, and growth notes | [`Startup/README.md`](Startup/README.md) |
 
 ## Citation
