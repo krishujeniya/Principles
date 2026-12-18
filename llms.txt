@@ -7,4 +7,16 @@
 > Repository: https://github.com/krishujeniya/Principles
 
 ## Overview
-Comprehensive reference repository providing structured frameworks for prompt engineering, cognitive modeling, and software engineering governance across Krish Ujeniya's autonomous agent systems.
+Comprehensive reference repository providing structured frameworks for prompt engineering, cognitive modeling, startup strategy, and software engineering governance across Krish Ujeniya's autonomous agent systems.
+
+## Repository Index
+- [Repository README](README.md): High-level overview, directory map, and citation metadata.
+- [Prompt Principles Index](Prompt/README.md): 26 AI company prompt and tool-use catalogs (14,889 combined principles).
+- [Web Psychology Catalogue](Psychology/Web/principles.md): 283 numbered web, UX, HCI, accessibility, and behavioral design principles with Apple, Google, and Instagram mappings.
+- [Short-Form Video Psychology](Psychology/short_form_video.md): 116 evidence-mapped principles for Reels, Shorts, Clips, and vertical video.
+- [Startup Principles Index](Startup/README.md): 46 curated startup, AI lab, engineering, deep-tech, and growth notes (395 sections) organized into:
+  - `Startup/ai-labs-and-frontier/` (12 notes)
+  - `Startup/ai-engineering-and-agents/` (12 notes)
+  - `Startup/strategy-and-moats/` (10 notes)
+  - `Startup/physical-ai-and-deep-tech/` (6 notes)
+  - `Startup/consumer-and-growth/` (6 notes)
